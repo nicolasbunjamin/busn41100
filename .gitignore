@@ -1,0 +1,13 @@
+# System files
+.DS_Store
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Data (prevent bloating the repo)
+data/
+
+# R environment (exclude the library, but keep the settings)
+renv/
+!renv/activate.R
+!renv/settings.json
